@@ -16,11 +16,11 @@ NAMES = {'tr': 'Türkçe', 'en': 'English', 'de': 'Deutsch', 'fr': 'Français', 
 
 # Son güncelleme tarihi, her dilde yazılışıyla.
 UPDATED = {
-    'tr': '4 Aralık 2026',
-    'en': '4 December 2026',
-    'de': '4. Dezember 2026',
-    'fr': '4 décembre 2026',
-    'ar': '4 ديسمبر 2026',
+    'tr': '5 Aralık 2026',
+    'en': '5 December 2026',
+    'de': '5. Dezember 2026',
+    'fr': '5 décembre 2026',
+    'ar': '5 ديسمبر 2026',
 }
 
 # İletişim e-postası henüz yok. Eklenince buraya yaz (ör. 'destek@ornek.com'); sayfalar otomatik güncellenir.
@@ -40,6 +40,7 @@ CONTENT = {
                 [
                     'Alışkanlıkların, tamamlama kayıtları ve saatleri, miktarlar, hatırlatma ayarları ve arşiv',
                     'Odaklan oturumlarının günlük özeti',
+                    'Seçtiğin günlük ruh hali (Eh işte / İyiyim / Harika) ve buna göre ayarlanan günlük hedefler',
                     'Ayarlar (dil, tema, bitiş sesi, düğme konumu)',
                     'Namaz vakitleri için konum (koordinat ve il adı), yalnızca bu özelliği kullanırsan',
                     'Ücretsiz denemenin başlangıç günü ve aboneliğin bitiş tarihi',
@@ -100,6 +101,7 @@ CONTENT = {
                 [
                     'Your habits, completion records and times, amounts, reminder settings and archive',
                     'A daily summary of your Focus sessions',
+                    'Your daily mood choice (So-so / I’m good / Great) and the daily targets adjusted to it',
                     'Settings (language, theme, end sound, button position)',
                     'Location for prayer times (coordinates and province name), only if you use this feature',
                     'The start day of your free trial and the expiry date of your subscription',
@@ -160,6 +162,7 @@ CONTENT = {
                 [
                     'Deine Gewohnheiten, Erledigungen und Uhrzeiten, Mengen, Erinnerungseinstellungen und das Archiv',
                     'Eine tägliche Zusammenfassung deiner Fokus-Sitzungen',
+                    'Deine tägliche Stimmung (Geht so / Gut / Super) und die daran angepassten Tagesziele',
                     'Einstellungen (Sprache, Design, Endton, Position der Schaltfläche)',
                     'Standort für die Gebetszeiten (Koordinaten und Provinzname), nur wenn du diese Funktion nutzt',
                     'Der Starttag deiner kostenlosen Testphase und das Ablaufdatum deines Abos',
@@ -220,6 +223,7 @@ CONTENT = {
                 [
                     'Tes habitudes, les enregistrements et heures de réalisation, les quantités, les réglages de rappel et les archives',
                     'Un résumé quotidien de tes sessions Focus',
+                    'Ton humeur du jour (Bof / Bien / Super) et les objectifs du jour adaptés en conséquence',
                     'Les réglages (langue, thème, son de fin, position du bouton)',
                     'La position pour les horaires de prière (coordonnées et nom de la province), seulement si tu utilises cette fonction',
                     'Le jour de début de ton essai gratuit et la date d’expiration de ton abonnement',
@@ -280,6 +284,7 @@ CONTENT = {
                 [
                     'عاداتك وسجلات إنجازها وأوقاتها والكميات وإعدادات التذكير والأرشيف',
                     'ملخص يومي لجلسات التركيز',
+                    'حالتك المزاجية اليومية التي تختارها (لا بأس / بخير / رائع) والأهداف اليومية المعدّلة بناءً عليها',
                     'الإعدادات (اللغة، المظهر، صوت الانتهاء، موضع الزر)',
                     'الموقع لحساب مواقيت الصلاة (الإحداثيات واسم المحافظة)، فقط إذا استخدمت هذه الميزة',
                     'يوم بدء الفترة التجريبية المجانية وتاريخ انتهاء اشتراكك',
