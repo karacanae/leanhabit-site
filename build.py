@@ -8,6 +8,7 @@ ve çalıştır:  python3 build.py
 
 Sayfalar dışarıdan hiçbir şey yüklemez (yazı tipi, betik, analitik yok); yalnızca HTML + CSS.
 """
+from urllib.parse import quote
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -335,15 +336,20 @@ CONTENT = {
     },
 }
 
+# Uygulama ikonu (C2), uygulama deposundaki scripts/icon/mark.js ile üretildi; sayfaya gömülüdür, dış kaynak yok.
+ICON_SVG = '<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="28" height="28"><defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14705A"/><stop offset="1" stop-color="#062A24"/></linearGradient><radialGradient id="h5" cx=".25" cy=".12" r=".8"><stop offset="0" stop-color="#fff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><clipPath id="c6"><rect width="1024" height="1024" rx="228"/></clipPath><filter id="s7" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#001510" flood-opacity="0.35"/></filter><linearGradient id="l0" gradientUnits="userSpaceOnUse" x1="290" y1="800" x2="730" y2="360"><stop offset="0" stop-color="#9FEBC9"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient><linearGradient id="l1" gradientUnits="userSpaceOnUse" x1="450" y1="660" x2="772" y2="300"><stop offset="0" stop-color="#5EE6A2"/><stop offset="1" stop-color="#DDFF7E"/></linearGradient><linearGradient id="l2" gradientUnits="userSpaceOnUse" x1="360" y1="180" x2="640" y2="330"><stop offset="0" stop-color="#C6F77E"/><stop offset="1" stop-color="#4FD98F"/></linearGradient><linearGradient id="l3" gradientUnits="userSpaceOnUse" x1="560" y1="330" x2="620" y2="380"><stop offset="0" stop-color="#FFC65C"/><stop offset="1" stop-color="#FF8A3D"/></linearGradient></defs><g clip-path="url(#c6)"><rect width="1024" height="1024" fill="url(#g4)"/><rect width="1024" height="1024" fill="url(#h5)"/><g filter="url(#s7)"><path d="M721.2 506.8A228 228 0 1 1 414.6 350.6" fill="none" stroke="url(#l0)" stroke-width="90" stroke-linecap="round"/><path d="M539.6 337.5A228 228 0 0 1 646.6 387.3" fill="none" stroke="url(#l3)" stroke-width="90" stroke-linecap="butt"/><path d="M470 620C470 540 512 430 486 316" fill="none" stroke="#5FDB98" stroke-width="30" stroke-linecap="round"/><path d="M486 322C515.1 240.3 443.3 182.2 360 180C352.3 263 401.4 341.2 486 322Z" fill="url(#l2)"/><path d="M470.9 305Q429.8 244.9 382.7 205.6" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="9" stroke-linecap="round"/><path d="M490 300C549.6 328 606.9 277.3 622 214C557.9 202.3 488.5 234.2 490 300Z" fill="url(#l2)"/><path d="M505.8 289.7Q559.7 262.6 598.2 229.5" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="9" stroke-linecap="round"/><path d="M374 548L466 640" fill="none" stroke="url(#l1)" stroke-width="80" stroke-linecap="round"/><path d="M495.7 666.8Q624.9 475.4 780.9 308L763.1 292Q586.3 440.6 436.3 613.2Z" fill="url(#l1)"/><circle cx="772" cy="300" r="12" fill="url(#l1)"/></g></g></svg>'
+FAVICON = 'data:image/svg+xml,' + quote(ICON_SVG)
+
 CSS = """
-:root{--bg:#F2F4EF;--surface:#FFFFFF;--text:#17262B;--muted:#677A80;--line:#DCE2DC;--accent:#3340E8;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--bg:#0F1618;--surface:#1A2326;--text:#EAF0EC;--muted:#8FA0A5;--line:#2A363A;--accent:#7C87FF}}
+:root{--bg:#F2F4EF;--surface:#FFFFFF;--text:#17262B;--muted:#677A80;--line:#DCE2DC;--accent:#127A5B;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0F1618;--surface:#1A2326;--text:#EAF0EC;--muted:#8FA0A5;--line:#2A363A;--accent:#22A579}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Noto Sans Arabic",sans-serif;-webkit-text-size-adjust:100%}
 a{color:var(--accent)}
 .wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
 header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:24px}
-.brand{font-weight:800;font-size:18px;color:var(--text);text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--text);text-decoration:none}
+.brand svg{width:28px;height:28px;flex:none}
 .langs{display:flex;flex-wrap:wrap;gap:6px}
 .langs a{font-size:14px;text-decoration:none;color:var(--muted);padding:4px 10px;border-radius:999px;background:var(--surface)}
 .langs a[aria-current]{background:var(--text);color:var(--bg)}
@@ -386,11 +392,12 @@ def page(lang: str, title: str, body: str, depth: int, here: str) -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
+<link rel="icon" href="{FAVICON}">
 <style>{CSS}</style>
 </head>
 <body>
 <div class="wrap">
-<header><a class="brand" href="{up}">🌱 Lean Habit</a>{nav}</header>
+<header><a class="brand" href="{up}">{ICON_SVG}<span>Lean Habit</span></a>{nav}</header>
 <main>
 {body}
 </main>
