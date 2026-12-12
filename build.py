@@ -25,7 +25,7 @@ UPDATED = {
 }
 
 # İletişim e-postası henüz yok. Eklenince buraya yaz (ör. 'destek@ornek.com'); sayfalar otomatik güncellenir.
-CONTACT_EMAIL = ''
+CONTACT_EMAIL = 'karacansoft@gmail.com'
 
 # Bölüm: (başlık, [paragraf veya madde listesi, ...]); madde listesi = Python listesi.
 CONTENT = {
