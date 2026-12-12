@@ -17,11 +17,11 @@ NAMES = {'tr': 'Türkçe', 'en': 'English', 'de': 'Deutsch', 'fr': 'Français', 
 
 # Son güncelleme tarihi, her dilde yazılışıyla.
 UPDATED = {
-    'tr': '5 Aralık 2026',
-    'en': '5 December 2026',
-    'de': '5. Dezember 2026',
-    'fr': '5 décembre 2026',
-    'ar': '5 ديسمبر 2026',
+    'tr': '12 Aralık 2026',
+    'en': '12 December 2026',
+    'de': '12. Dezember 2026',
+    'fr': '12 décembre 2026',
+    'ar': '12 ديسمبر 2026',
 }
 
 # İletişim e-postası henüz yok. Eklenince buraya yaz (ör. 'destek@ornek.com'); sayfalar otomatik güncellenir.
@@ -34,7 +34,7 @@ CONTENT = {
         'privacy': 'Gizlilik Politikası',
         'support': 'Destek',
         'updated': 'Son güncelleme',
-        'privacy_lead': 'Lean Habit, alışkanlık ve odak takibi için bir uygulamadır. Kısaca: <strong>kişisel verilerini toplamıyoruz.</strong> Hesap, sunucu, reklam, analitik veya izleme yoktur. Uygulamaya girdiğin her şey yalnızca senin telefonunda saklanır.',
+        'privacy_lead': 'Lean Habit, alışkanlık ve odak takibi için bir uygulamadır. Kısaca: <strong>kişisel verilerini toplamıyoruz.</strong> Hesap, sunucu, reklam veya izleme yoktur; uygulamayı nasıl kullandığın analiz edilmez. Uygulamaya girdiğin her şey yalnızca senin telefonunda saklanır.',
         'privacy_sections': [
             ('Telefonunda saklananlar', [
                 'Aşağıdakiler yalnızca cihazında, uygulamanın kendi depolama alanında tutulur; bize ya da üçüncü taraflara gönderilmez:',
@@ -58,6 +58,7 @@ CONTENT = {
             ]),
             ('Uygulama güncellemeleri', [
                 'Uygulama, hata düzeltmelerini ve yenilikleri alabilmek için açılırken Expo (650 Industries, Inc.) güncelleme sunucusuna yeni bir sürüm olup olmadığını sorar. Bu istekte yalnızca teknik bilgiler gider: uygulamanın sürümü, platform (iOS/Android), güncelleme kanalı ve bu kuruluma özgü, rastgele üretilmiş bir kimlik. Alışkanlık verilerin, konumun veya kişisel bilgilerin gönderilmez. Her internet bağlantısında olduğu gibi IP adresin bu sunucu tarafından görülebilir.',
+                'Bir güncelleme telefonda açılamazsa, sonraki istekte açılamayan güncellemelerin kimlikleri ve uygulamanın açılmasını durduran son hatanın kısa teknik metni de gönderilir. Expo bu bilgileri bizim adımıza işler: bir güncellemenin kaç kuruluma ulaştığını ve kaçında açılamadığını sayar, kademeli dağıtımda güncellemenin hangi kurulumlara gideceğini seçer. Bu bilgiler reklam için kullanılmaz ve başka uygulamaların verileriyle birleştirilmez.',
             ]),
             ('Yedekleme', [
                 'Telefonunun kendi yedekleme özelliği (iCloud Yedekleme, Android yedeklemesi) açıksa, uygulamanın verileri işletim sisteminin yedeğine dahil olabilir. Bu yedekleri Apple ya da Google yönetir; bizim erişimimiz yoktur.',
@@ -95,7 +96,7 @@ CONTENT = {
         'privacy': 'Privacy Policy',
         'support': 'Support',
         'updated': 'Last updated',
-        'privacy_lead': 'Lean Habit is an app for tracking habits and focus. In short: <strong>we don’t collect your personal data.</strong> There is no account, no server, no ads, no analytics and no tracking. Everything you enter stays on your phone.',
+        'privacy_lead': 'Lean Habit is an app for tracking habits and focus. In short: <strong>we don’t collect your personal data.</strong> There is no account, no server, no ads and no tracking, and nobody analyses how you use the app. Everything you enter stays on your phone.',
         'privacy_sections': [
             ('What is stored on your phone', [
                 'The following is kept only on your device, in the app’s own storage; it is not sent to us or to any third party:',
@@ -119,6 +120,7 @@ CONTENT = {
             ]),
             ('App updates', [
                 'To receive bug fixes and improvements, the app asks the Expo (650 Industries, Inc.) update server whether a new version is available when it opens. This request contains only technical information: the app version, the platform (iOS/Android), the update channel and a randomly generated identifier for this installation. Your habit data, location and personal information are not sent. As with any internet connection, your IP address may be visible to this server.',
+                'If an update fails to open on the phone, the next request also includes the identifiers of the updates that failed and the short technical text of the last error that stopped the app from opening. Expo processes this information on our behalf: it counts how many installations an update reached and how many could not open it, and decides which installations receive an update during a gradual rollout. This information is not used for advertising and is not combined with data from other apps.',
             ]),
             ('Backups', [
                 'If your phone’s own backup feature (iCloud Backup, Android backup) is turned on, the app’s data may be included in the operating system’s backup. Those backups are managed by Apple or Google; we have no access to them.',
@@ -156,7 +158,7 @@ CONTENT = {
         'privacy': 'Datenschutzerklärung',
         'support': 'Hilfe',
         'updated': 'Zuletzt aktualisiert',
-        'privacy_lead': 'Lean Habit ist eine App, mit der du Gewohnheiten und Fokuszeiten verfolgst. Kurz gesagt: <strong>Wir erheben keine personenbezogenen Daten.</strong> Es gibt kein Konto, keinen Server, keine Werbung, keine Analyse und kein Tracking. Alles, was du eingibst, bleibt auf deinem Telefon.',
+        'privacy_lead': 'Lean Habit ist eine App, mit der du Gewohnheiten und Fokuszeiten verfolgst. Kurz gesagt: <strong>Wir erheben keine personenbezogenen Daten.</strong> Es gibt kein Konto, keinen Server, keine Werbung und kein Tracking, und deine Nutzung wird nicht ausgewertet. Alles, was du eingibst, bleibt auf deinem Telefon.',
         'privacy_sections': [
             ('Was auf deinem Telefon gespeichert wird', [
                 'Folgendes wird ausschließlich auf deinem Gerät im Speicher der App abgelegt und weder an uns noch an Dritte übermittelt:',
@@ -180,6 +182,7 @@ CONTENT = {
             ]),
             ('App-Updates', [
                 'Um Fehlerbehebungen und Verbesserungen zu erhalten, fragt die App beim Öffnen den Update-Server von Expo (650 Industries, Inc.), ob eine neue Version verfügbar ist. Diese Anfrage enthält nur technische Angaben: die App-Version, die Plattform (iOS/Android), den Update-Kanal und eine zufällig erzeugte Kennung dieser Installation. Deine Gewohnheitsdaten, dein Standort und persönliche Angaben werden nicht gesendet. Wie bei jeder Internetverbindung kann deine IP-Adresse für diesen Server sichtbar sein.',
+                'Lässt sich ein Update auf dem Telefon nicht öffnen, enthält die nächste Anfrage zusätzlich die Kennungen der fehlgeschlagenen Updates und den kurzen technischen Text des letzten Fehlers, der das Öffnen der App verhindert hat. Expo verarbeitet diese Angaben in unserem Auftrag: Es zählt, wie viele Installationen ein Update erreicht hat und bei wie vielen es sich nicht öffnen ließ, und wählt bei einer schrittweisen Verteilung aus, welche Installationen das Update erhalten. Diese Angaben werden nicht für Werbung verwendet und nicht mit Daten anderer Apps zusammengeführt.',
             ]),
             ('Backups', [
                 'Wenn die Backup-Funktion deines Telefons (iCloud-Backup, Android-Sicherung) aktiviert ist, können die Daten der App in die Sicherung des Betriebssystems aufgenommen werden. Diese Sicherungen verwalten Apple bzw. Google; wir haben keinen Zugriff darauf.',
@@ -217,7 +220,7 @@ CONTENT = {
         'privacy': 'Politique de confidentialité',
         'support': 'Assistance',
         'updated': 'Dernière mise à jour',
-        'privacy_lead': 'Lean Habit est une application pour suivre tes habitudes et ta concentration. En bref&nbsp;: <strong>nous ne collectons pas tes données personnelles.</strong> Pas de compte, pas de serveur, pas de publicité, pas d’analyse ni de pistage. Tout ce que tu saisis reste sur ton téléphone.',
+        'privacy_lead': 'Lean Habit est une application pour suivre tes habitudes et ta concentration. En bref&nbsp;: <strong>nous ne collectons pas tes données personnelles.</strong> Pas de compte, pas de serveur, pas de publicité ni de pistage, et personne n’analyse ton utilisation. Tout ce que tu saisis reste sur ton téléphone.',
         'privacy_sections': [
             ('Ce qui est enregistré sur ton téléphone', [
                 'Les éléments suivants sont conservés uniquement sur ton appareil, dans l’espace de stockage de l’application&nbsp;; ils ne sont envoyés ni à nous ni à des tiers&nbsp;:',
@@ -241,6 +244,7 @@ CONTENT = {
             ]),
             ('Mises à jour de l’application', [
                 'Pour recevoir des corrections et des améliorations, l’application demande à l’ouverture au serveur de mises à jour d’Expo (650 Industries, Inc.) si une nouvelle version est disponible. Cette requête ne contient que des informations techniques&nbsp;: la version de l’application, la plateforme (iOS/Android), le canal de mise à jour et un identifiant généré aléatoirement pour cette installation. Tes données d’habitudes, ta position et tes informations personnelles ne sont pas envoyées. Comme pour toute connexion à Internet, ton adresse IP peut être visible par ce serveur.',
+                'Si une mise à jour ne s’ouvre pas sur le téléphone, la requête suivante contient aussi les identifiants des mises à jour en échec et le court texte technique de la dernière erreur qui a empêché l’application de s’ouvrir. Expo traite ces informations pour notre compte&nbsp;: il compte combien d’installations une mise à jour a atteintes et combien n’ont pas pu l’ouvrir, et choisit quelles installations la reçoivent lors d’un déploiement progressif. Ces informations ne servent pas à la publicité et ne sont pas combinées avec les données d’autres applications.',
             ]),
             ('Sauvegardes', [
                 'Si la fonction de sauvegarde de ton téléphone (sauvegarde iCloud, sauvegarde Android) est activée, les données de l’application peuvent être incluses dans la sauvegarde du système. Ces sauvegardes sont gérées par Apple ou Google&nbsp;; nous n’y avons pas accès.',
@@ -278,7 +282,7 @@ CONTENT = {
         'privacy': 'سياسة الخصوصية',
         'support': 'الدعم',
         'updated': 'آخر تحديث',
-        'privacy_lead': 'Lean Habit تطبيق لتتبّع العادات والتركيز. باختصار: <strong>لا نجمع بياناتك الشخصية.</strong> لا يوجد حساب ولا خادم ولا إعلانات ولا تحليلات ولا تتبّع. كل ما تُدخله يبقى على هاتفك فقط.',
+        'privacy_lead': 'Lean Habit تطبيق لتتبّع العادات والتركيز. باختصار: <strong>لا نجمع بياناتك الشخصية.</strong> لا يوجد حساب ولا خادم ولا إعلانات ولا تتبّع، ولا يُحلَّل استخدامك للتطبيق. كل ما تُدخله يبقى على هاتفك فقط.',
         'privacy_sections': [
             ('ما يُحفظ على هاتفك', [
                 'تُحفظ البيانات التالية على جهازك فقط، داخل مساحة التخزين الخاصة بالتطبيق، ولا تُرسل إلينا ولا إلى أي طرف ثالث:',
@@ -302,6 +306,7 @@ CONTENT = {
             ]),
             ('تحديثات التطبيق', [
                 'للحصول على إصلاحات الأخطاء والتحسينات، يسأل التطبيق عند فتحه خادم التحديثات التابع لـ Expo (650 Industries, Inc.) عمّا إذا كان هناك إصدار جديد. يتضمن هذا الطلب معلومات تقنية فقط: إصدار التطبيق، والمنصة (iOS/Android)، وقناة التحديث، ومعرّفًا عشوائيًا خاصًا بهذا التثبيت. لا تُرسل بيانات عاداتك ولا موقعك ولا معلوماتك الشخصية. وكما في أي اتصال بالإنترنت، قد يكون عنوان IP الخاص بك مرئيًا لهذا الخادم.',
+                'إذا تعذّر فتح تحديث على الهاتف، يتضمن الطلب التالي أيضًا معرّفات التحديثات التي فشلت والنص التقني القصير لآخر خطأ منع التطبيق من الفتح. تعالج Expo هذه المعلومات نيابةً عنا: تحسب عدد التثبيتات التي وصل إليها التحديث وعدد التي تعذّر فيها فتحه، وتختار التثبيتات التي تتلقى التحديث عند التوزيع التدريجي. لا تُستخدم هذه المعلومات للإعلانات ولا تُدمج مع بيانات تطبيقات أخرى.',
             ]),
             ('النسخ الاحتياطي', [
                 'إذا كانت ميزة النسخ الاحتياطي في هاتفك مفعّلة (نسخ iCloud الاحتياطي أو نسخ Android الاحتياطي)، فقد تُضمَّن بيانات التطبيق في النسخة الاحتياطية لنظام التشغيل. تدير Apple أو Google هذه النسخ، ولا يمكننا الوصول إليها.',
